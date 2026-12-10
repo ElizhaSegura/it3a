@@ -53,7 +53,7 @@ function endUserSession($pdo){
 }
 
     // Function check user for active session
-    function hasActiveSession($pdo, $user_id){
+    function hasActiveUserSession($pdo, $user_id){
         $stmt = $pdo->prepare("
             SELECT session_id
             FROM user_sessions
@@ -77,7 +77,7 @@ global $pdo;
     // 10 secs for testing
     // 1800 secs for 30 mins session time
 
-    $timeout = 10;
+    $timeout = 60;
 
     // Check last activity
     if(isset($_SESSION['last_activity'])){
