@@ -207,7 +207,6 @@ if ($section === 'payment' && $action === 'create' && $_SERVER['REQUEST_METHOD']
                         <th>Location</th>
                         <th>Reserved At</th>
                         <th>Status</th>
-                        <th>Actions</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -219,15 +218,6 @@ if ($section === 'payment' && $action === 'create' && $_SERVER['REQUEST_METHOD']
                             <td><?= htmlspecialchars($lot['lot_category']) ?></td>
                             <td><?= htmlspecialchars($lot['lot_reserved_at'] ?? '') ?></td>
                             <td><?= htmlspecialchars($lot['lot_status']) ?></td>
-                            <td>
-                                <?php if ($lot['lot_status'] === 'Pending'): ?>
-                                    <a href="index.php?section=lots&action=update&id=<?= $lot['lot_id'] ?>">Edit</a>
-                                    |
-                                    <a href="index.php?section=lots&action=delete&id=<?= $lot['lot_id'] ?>" onclick="return confirm('Are you sure you want to delete this lot?');">Delete</a>
-                                <?php else: ?>
-                                    Locked(<?= htmlspecialchars($lot['lot_status']) ?>)
-                                <?php endif; ?>
-                            </td>
                         </tr>
                     <?php endforeach; ?>
                 </tbody>
