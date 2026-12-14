@@ -360,21 +360,6 @@
         .chip.unpaid { background: #fff3e0; color: #ef6c00; }
         .chip.rejected { background: #ffebee; color: #c62828; }
 
-        /* ---- PHOTO BACKGROUND (put your photo at images/cemetery.jpg) ---- */
-        body {
-            background-image: linear-gradient(rgba(245,245,245,0.85), rgba(245,245,245,0.85)),
-                              url('images/cemetery.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* sign in / sign up pages: lighter overlay so the photo shows more */
-        body.auth {
-            background-image: linear-gradient(rgba(245,245,245,0.25), rgba(245,245,245,0.25)),
-                              url('images/cemetery.jpg');
-        }
-
-
         /* Notification (plain text) */
         .notice {
             margin-bottom: 1.5rem;
